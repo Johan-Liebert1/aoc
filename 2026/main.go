@@ -1,5 +1,5 @@
 package main
 
 func main() {
-	 day2p1()
+	 day2p2()
 }
