@@ -14,5 +14,5 @@ func PrintGrid(grid grid) {
 }
 
 func main() {
-	 day3p1()
+	 day3p2()
 }
